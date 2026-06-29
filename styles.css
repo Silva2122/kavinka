@@ -47,20 +47,10 @@ button {
   isolation: isolate;
 }
 
-.hero__image,
 .hero__video,
 .hero__overlay {
   position: absolute;
   inset: 0;
-}
-
-.hero__image {
-  z-index: -4;
-  background:
-    linear-gradient(135deg, rgba(16, 28, 25, 0.1), rgba(12, 18, 16, 0.2)),
-    url("./assets/kvinka-nature.jpg") center / cover no-repeat;
-  filter: saturate(0.72) contrast(1.08) brightness(0.68);
-  transform: scale(1.04);
 }
 
 .hero__video {

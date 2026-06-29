@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кавинка - рыболовная база</title>
+    <meta
+      name="description"
+      content="Кавинка - рыболовная база в Магадане. Пароль в мир дикой природы."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <section class="hero" aria-label="Главный экран Кавинка">
+        <div class="hero__image" aria-hidden="true"></div>
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="./assets/kvinka-nature.jpg"
+          aria-hidden="true"
+        >
+          <source
+            src="./Brown_Trout_swimming_in_river_202606291442 (1).mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="hero__overlay" aria-hidden="true"></div>
+
+        <div class="hero__frame">
+          <header class="topbar">
+            <a class="logo" href="/" aria-label="Кавинка, рыболовная база">
+              <span>Кавинка</span>
+              <small>рыболовная база</small>
+            </a>
+
+            <nav class="nav" aria-label="Основная навигация">
+              <a href="#about">О туре</a>
+              <a href="#houses">Размещение</a>
+              <a href="#price">Стоимость</a>
+              <a href="#schedule">Расписание</a>
+              <a href="#program">Программа тура</a>
+              <a href="#individual">Индивидуальный тур</a>
+              <a href="#excursions">Экскурсии</a>
+              <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="topbar__right">
+              <span>RU</span>
+              <button class="menu" type="button" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+          </header>
+
+          <div class="hero__content">
+            <div class="geo-row">
+              <p class="location">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 21s7-6.3 7-12A7 7 0 0 0 5 9c0 5.7 7 12 7 12Z" />
+                  <circle cx="12" cy="9" r="2.5" />
+                </svg>
+                Магадан
+              </p>
+            </div>
+
+            <h1>
+              <span class="headline-top">
+                Пароль в мир
+                <span class="coords coords--desktop" aria-label="Координаты базы">
+                  <span>59°47'32.61&quot;N</span>
+                  <i aria-hidden="true"></i>
+                  <span>148°16'24.23&quot;E</span>
+                </span>
+                <a class="booking-cta booking-cta--desktop" href="mailto:info@xn--80aafn3azc.xn--p1ai">
+                  <span>Забронировать</span>
+                  <i aria-hidden="true">→</i>
+                </a>
+              </span>
+              <strong>дикой природы</strong>
+            </h1>
+
+            <div class="coords coords--mobile" aria-label="Координаты базы">
+              <span>59°47'32.61&quot;N</span>
+              <i aria-hidden="true"></i>
+              <span>148°16'24.23&quot;E</span>
+            </div>
+
+            <div class="hero__meta">
+              <p>
+                Рыболовная база среди северной тишины, чистой воды и настоящей
+                дикой природы.
+              </p>
+            </div>
+
+            <a class="booking-cta booking-cta--mobile" href="mailto:info@xn--80aafn3azc.xn--p1ai">
+              <span>Забронировать</span>
+              <i aria-hidden="true">→</i>
+            </a>
+          </div>
+
+          <div class="site-soon" aria-label="Сайт скоро откроется">
+            Скоро здесь будет сайт
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
